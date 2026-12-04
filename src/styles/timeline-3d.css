@@ -1,0 +1,50 @@
+/* ----- HERO ----- */
+.timeline-visual.timeline-3d {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  min-height: 360px;
+}
+
+.timeline-visual.timeline-3d canvas {
+  display: block;
+}
+
+/* ----- CARTES DE LA FRISE ----- */
+.timeline-card-3d {
+  width: 100%;
+  height: 170px;
+  margin: 6px 0 10px;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 40%, #ffffff 0%, #f1f5f9 100%);
+  overflow: hidden;
+}
+
+.mini-3d {
+  width: 100%;
+  height: 100%;
+}
+
+.mini-3d canvas {
+  display: block;
+}
+
+/* ----- FILTRES : léger relief 3D ----- */
+.timeline-controls button {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.timeline-controls button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+}
+
+.timeline-controls button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 900px) {
+  .timeline-visual.timeline-3d {
+    height: 340px;
+  }
+}

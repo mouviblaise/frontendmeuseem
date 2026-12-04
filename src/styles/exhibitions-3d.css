@@ -1,0 +1,66 @@
+/* ----- HERO : portail 3D à droite ----- */
+.exhibitions-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.exhibitions-hero-3d {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  pointer-events: none; /* ne bloque pas les clics sur le texte */
+}
+
+.exhibitions-hero-3d canvas {
+  display: block;
+}
+
+.exhibitions-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* ----- CARTES : objet 3D dans le visuel ----- */
+.exhibition-visual {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.exhibition-3d-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.exhibition-3d-canvas canvas {
+  display: block;
+}
+
+.exhibition-visual .exhibition-number {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.exhibition-visual .exhibition-period {
+  position: absolute;
+  bottom: 16px;
+  left: 20px;
+  z-index: 2;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+  pointer-events: none;
+}
+
+@media (max-width: 900px) {
+  .exhibitions-hero-3d {
+    width: 100%;
+    opacity: 0.35; /* le portail passe derrière le texte */
+  }
+}

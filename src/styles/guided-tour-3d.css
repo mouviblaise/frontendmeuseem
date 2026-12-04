@@ -1,0 +1,47 @@
+.tour-3d-stage {
+  position: relative;
+  height: 75vh;
+  min-height: 480px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.tour-3d-stage canvas {
+  display: block;
+}
+
+.tour-3d-card {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  max-width: 420px;
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  border-left: 5px solid #2563eb;
+  pointer-events: none; /* laisse la souris agir sur la scène */
+}
+
+.tour-3d-card.future {
+  border-left-color: #7c3aed;
+}
+
+.tour-3d-card h3 { margin: 8px 0 2px; font-size: 1.4rem; }
+.tour-3d-card h4 { margin: 0 0 10px; font-size: 1rem; color: #64748b; font-weight: 500; }
+.tour-3d-card p  { font-size: 0.92rem; line-height: 1.5; color: #334155; }
+
+@media (max-width: 640px) {
+  .tour-3d-card {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
+    padding: 16px;
+  }
+  .tour-3d-card p { font-size: 0.85rem; }
+}
