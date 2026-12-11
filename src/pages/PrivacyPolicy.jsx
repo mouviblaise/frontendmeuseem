@@ -1,4 +1,4 @@
-import '../styles/legal.css';
+/*import '../styles/legal.css';
 
 function PrivacyPolicy() {
     return (
@@ -416,4 +416,4 @@ function PrivacyPolicy() {
     );
 }
 
-export default PrivacyPolicy;
+export default PrivacyPolicy;*/

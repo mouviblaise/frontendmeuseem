@@ -1,4 +1,4 @@
-import '../styles/legal.css';
+/*import '../styles/legal.css';
 
 function LegalNotice() {
     return (
@@ -154,4 +154,4 @@ function LegalNotice() {
     );
 }
 
-export default LegalNotice;
+export default LegalNotice;*/
