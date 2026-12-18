@@ -17,10 +17,6 @@ import Exhibitions from './pages/Exhibitions';
 import GuidedTour from './pages/GuidedTour';
 import FutureChallenge from './pages/FutureChallenge';
 import MuseumSearch from './pages/MuseumSearch';
-import LegalNotice from './pages/LegalNotice';
-import PrivacyPolicy from './pages/PrivacyPolicy';
-
-import JuryAccess from './pages/JuryAccess';
 import JuryStats from './pages/JuryStats';
 
 const API_URL = 'http://localhost/museum-2046-api/api/track-visit.php';
@@ -92,13 +88,6 @@ function App() {
                     <Route path="/future-challenge" element={<FutureChallenge />} />
                     <Route path="/search" element={<MuseumSearch />} />
 
-                    {/* Documents juridiques */}
-                    <Route path="/mentions-legales" element={<LegalNotice />} />
-                    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-
-                    {/* Connexion du jury */}
-                    <Route path="/jury" element={<JuryAccess />} />
-
                     {/* Routes protégées */}
                     <Route element={<JuryProtectedRoute />}>
                         <Route
@@ -109,7 +98,6 @@ function App() {
                 </Routes>
             </main>
 
-            {/* Pied de page */}
             <Footer />
         </>
     );
