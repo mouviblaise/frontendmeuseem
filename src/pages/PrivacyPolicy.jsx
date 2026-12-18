@@ -49,17 +49,17 @@ function PrivacyPolicy() {
                     <ul>
                         <li>
                             <strong>Nom :</strong>
-                            [Nom de la personne ou de l'organisation]
+                            MOUVI Blaise kokou
                         </li>
 
                         <li>
                             <strong>Adresse :</strong>
-                            [Adresse postale]
+                            ???
                         </li>
 
                         <li>
                             <strong>Contact :</strong>
-                            [Adresse e-mail]
+                            blaisekokou.mouvi@viacesi.fr
                         </li>
                     </ul>
                 </section>

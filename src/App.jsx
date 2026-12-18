@@ -93,8 +93,7 @@ function App() {
                     <Route path="/search" element={<MuseumSearch />} />
 
                     {/* Documents juridiques */}
-                    <Route path="/mentions-legales" element={<LegalNotice />} />
-                    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+                    
 
                     {/* Connexion du jury */}
                     <Route path="/jury" element={<JuryAccess />} />
