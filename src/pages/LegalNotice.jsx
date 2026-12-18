@@ -1,4 +1,4 @@
-/*import '../styles/legal.css';
+import '../styles/legal.css';
 
 function LegalNotice() {
     return (
@@ -26,22 +26,22 @@ function LegalNotice() {
                     <ul>
                         <li>
                             <strong>Responsable de publication :</strong>
-                            [Nom et prénom du responsable]
+                            MOUVI Blaise kokou
                         </li>
 
                         <li>
                             <strong>Équipe / Organisation :</strong>
-                            [Nom de l'équipe ou de l'établissement]
+                            Mandy Russell lovers
                         </li>
 
                         <li>
                             <strong>Adresse :</strong>
-                            [Adresse postale]
+                            ???
                         </li>
 
                         <li>
                             <strong>Contact :</strong>
-                            [Adresse e-mail de contact]
+                            blaisekokou.mouvi@viacesi.fr
                         </li>
                     </ul>
                 </section>
@@ -51,40 +51,11 @@ function LegalNotice() {
 
                     <p>
                         Le directeur de publication est :
-                        [Nom et prénom du directeur de publication].
+                        Mouvi Blaise kokou
                     </p>
                 </section>
 
-                <section>
-                    <h2>3. Hébergement</h2>
-
-                    <p>
-                        Le site est hébergé par :
-                    </p>
-
-                    <ul>
-                        <li>
-                            <strong>Hébergeur :</strong>
-                            [Nom de l'hébergeur]
-                        </li>
-
-                        <li>
-                            <strong>Adresse :</strong>
-                            [Adresse de l'hébergeur]
-                        </li>
-
-                        <li>
-                            <strong>Site web :</strong>
-                            [Site officiel de l'hébergeur]
-                        </li>
-                    </ul>
-
-                    <p>
-                        Ces informations doivent correspondre à
-                        l'hébergement réellement utilisé lors de
-                        la mise en ligne du site.
-                    </p>
-                </section>
+                
 
                 <section>
                     <h2>4. Propriété intellectuelle</h2>
@@ -145,7 +116,7 @@ function LegalNotice() {
                     </p>
 
                     <p>
-                        <strong>[Adresse e-mail de contact]</strong>
+                        
                     </p>
                 </section>
 
@@ -154,4 +125,4 @@ function LegalNotice() {
     );
 }
 
-export default LegalNotice;*/
+export default LegalNotice;

@@ -17,8 +17,8 @@ import Exhibitions from './pages/Exhibitions';
 import GuidedTour from './pages/GuidedTour';
 import FutureChallenge from './pages/FutureChallenge';
 import MuseumSearch from './pages/MuseumSearch';
-//import LegalNotice from './pages/LegalNotice';
-//import PrivacyPolicy from './pages/PrivacyPolicy';
+import LegalNotice from './pages/LegalNotice';
+import PrivacyPolicy from './pages/PrivacyPolicy';
 
 import JuryAccess from './pages/JuryAccess';
 import JuryStats from './pages/JuryStats';
@@ -93,7 +93,8 @@ function App() {
                     <Route path="/search" element={<MuseumSearch />} />
 
                     {/* Documents juridiques */}
-                    
+                    <Route path="/mentions-legales" element={<LegalNotice />} />
+                    <Route path="/privacy-policy" element={<PrivacyPolicy />} />
 
                     {/* Connexion du jury */}
                     <Route path="/jury" element={<JuryAccess />} />
