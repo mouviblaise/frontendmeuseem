@@ -1,4 +1,4 @@
-/*import { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Navigate } from 'react-router-dom';
 import '../styles/jury-access.css';
 
@@ -174,4 +174,4 @@ function JuryAccess() {
     );
 }
 
-export default JuryAccess;//*/
+export default JuryAccess;
